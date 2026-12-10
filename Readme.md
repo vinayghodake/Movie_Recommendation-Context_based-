@@ -91,4 +91,4 @@ Python · Pandas · NumPy · scikit-learn · NLTK · Streamlit · TMDB API
  
 ## Author
  
-**Vinay Ghodake**, B.Tech CSE (AI/ML), Mumbai University
+**Vinay Ghodake**, B.Tech CSE , Mumbai University
